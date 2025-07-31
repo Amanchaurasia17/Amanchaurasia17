@@ -5,19 +5,20 @@
 </p>
 
 ---
-
 ## 📝 About Me
 
-I'm a pre-final year B.Tech student in Electrical Engineering at **IET Lucknow**, and a passionate full-stack developer committed to building meaningful, real-world solutions. 
+I'm a final-year B.Tech student in Electrical Engineering at **IET Lucknow**, and a passionate full-stack developer focused on building scalable, real-world solutions.
 
-🔭 Currently exploring **cloud-native technologies**, **DevOps**, **AI/ML**, **service mesh**, and **Web3**.  
-💻 Actively contributing to open-source projects, particularly **Layer5 (Meshery)**.  
-🏆 Finalist at **Smart India Hackathon 2024**, where I worked on an AI-powered Post Office Identification System.
+🔧 I work extensively with **cloud-native technologies**, **DevOps tools**, **AI/ML frameworks**, and **service mesh architectures** to build modern, distributed applications.  
+💻 Active contributor to open-source projects like **Layer5 (Meshery)**, where I collaborate on cloud-native tooling and community-driven development.  
+🏆 Finalist at **Smart India Hackathon 2024**, where I developed an **AI-powered Post Office Identification System** to improve delivery accuracy and efficiency.
 
-With a solid foundation in **DSA**, **system design**, and **modern software architecture**, I focus on creating scalable, secure, and intelligent applications.  
-🚀 My **1800+ LeetCode contest rating** reflects a strong commitment to problem-solving and continuous learning.
+With a solid foundation in **Data Structures & Algorithms**, **system design**, and **modern software architecture**, I build software that's robust, secure, and production-ready.  
+🚀 I have a **1900+ LeetCode contest rating**, hold the **Knight badge**, and consistently apply problem-solving skills to real-world challenges.
 
-I'm always open to collaboration and love working in fast-paced, team-oriented environments. Let’s build something impactful together!
+I'm always excited to collaborate, innovate, and work in fast-paced, engineering-driven teams.  
+Let’s build something impactful together!
+
 
 
 
