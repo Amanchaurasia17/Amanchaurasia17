@@ -1,7 +1,7 @@
 <h2 align="center">Aman Chaurasiya</h2>
 <p align="center">
   <strong>Software Development Engineer | Open Source Contributor | Innovator</strong><br>
-  📍 Lucknow, India &nbsp;|&nbsp; 📧 <a href="mailto:amanchaurasiya14@gmail.com">amanchaurasiya14@gmail.com</a>
+  📍 Lucknow, India &nbsp;|&nbsp; 📧 <a href="mailto:amanchaurasiya92@gmail.com">amanchaurasiya92@gmail.com</a>
 </p>
 
 ---
