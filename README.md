@@ -1,26 +1,21 @@
 <h2 align="center">Aman Chaurasiya</h2>
 <p align="center">
-  <strong>Software Development Engineer | Open Source Contributor | Innovator</strong><br>
-  📍 Lucknow, India &nbsp;|&nbsp; 📧 <a href="mailto:amanchaurasiya92@gmail.com">amanchaurasiya92@gmail.com</a>
+  <strong>Software Engineer (Backend / Full Stack) | AI Engineer | LeetCode Knight</strong><br>
+  📍 Noida, India &nbsp;|&nbsp; 📧 <a href="mailto:amanchaurasia6363@gmail.com">amanchaurasia6363@gmail.com</a>
 </p>
 
 ---
+
 ## 📝 About Me
 
-I'm a final-year B.Tech student in Electrical Engineering at **IET Lucknow**, and a passionate full-stack developer focused on building scalable, real-world solutions.
+I'm a B.Tech graduate from **IET Lucknow ('26)** currently working as an **AI Engineer at Global Autotech**, where I build real-time industrial IoT monitoring systems for High-Pressure Die Casting (HPDC) & CNC/VMC machines and computer vision pipelines for workplace safety.
 
-🔧 I work extensively with **cloud-native technologies**, **DevOps tools**, **AI/ML frameworks**, and **service mesh architectures** to build modern, distributed applications.  
-💻 Active contributor to open-source projects like **Layer5 (Meshery)**, where I collaborate on cloud-native tooling and community-driven development.  
-🏆 Finalist at **Smart India Hackathon 2024**, where I developed an **AI-powered Post Office Identification System** to improve delivery accuracy and efficiency.
+- 💼 Previously interned at **Ariesview** (layout-aware RAG chunking & multi-turn session memory for real-estate AI workflows) and worked part-time with **AfterQuery** (containerized full-stack environments to evaluate LLM coding agents).
+- 💻 Active contributor to open-source projects like **Layer5 (Meshery)**, collaborating on cloud-native tooling and community-driven development.
+- 🏆 Finalist at **Smart India Hackathon 2024** & Winner at **Navonmesh 2025** • **TCS CodeVita '25** & **Hackquest '25** Round 1 Qualifier (Top 1000).
+- 🚀 **LeetCode Knight** with a **1900+ contest rating (Top 3%)** and **900+ DSA problems solved** across LeetCode, GeeksforGeeks, and Codeforces.
 
-With a solid foundation in **Data Structures & Algorithms**, **system design**, and **modern software architecture**, I build software that's robust, secure, and production-ready.  
-🚀 I have a **1900+ LeetCode contest rating**, hold the **Knight badge**, and consistently apply problem-solving skills to real-world challenges.
-
-I'm always excited to collaborate, innovate, and work in fast-paced, engineering-driven teams.  
-Let’s build something impactful together!
-
-
-
+With a solid foundation in **Data Structures & Algorithms**, **System Design**, and **modern software architecture**, I build software that's robust, secure, and production-ready. Always excited to collaborate, innovate, and work in fast-paced, engineering-driven teams!
 
 ---
 
@@ -28,6 +23,7 @@ Let’s build something impactful together!
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanchaurasiya14/)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Amanchaurasia17)
+[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/amanchaurasia14/)
 [![Twitter](https://img.shields.io/badge/-X-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://x.com/iam_Aman_14)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/amanchaurasia.14)
 [![Facebook](https://img.shields.io/badge/-Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/share/1ArJqYjDyb/)
@@ -50,7 +46,7 @@ Let’s build something impactful together!
 ![React.js](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
 ![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat&logo=react)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3)
@@ -78,6 +74,7 @@ Let’s build something impactful together!
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat&logo=raspberrypi)
 ![Arduino Uno](https://img.shields.io/badge/Arduino%20Uno-00979D?style=flat&logo=arduino)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 
 ---
 
@@ -92,6 +89,6 @@ Let’s build something impactful together!
 
 ## 🎲 Fun Facts & Hobbies
 
-- 🔍 Always exploring new technologies and frameworks  
-- 🤝 Passionate about open source and community-driven development  
+- 🔍 Always exploring new technologies and frameworks
+- 🤝 Passionate about open source and community-driven development
 - 🏏 Enjoy playing cricket and going on hikes
